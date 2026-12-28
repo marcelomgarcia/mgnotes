@@ -341,6 +341,8 @@ Tools and docs to monitor performance of MySQL database:
 
 ### Image
 
+> **Note (2026-12-28):** the commands in this section are the original ones, for MySQL 8.0. The `prod_irts` container now runs Percona Server 8.4, and MySQL 8.0 cannot open its data directory, so don't run them on `/data/databases/mysql_data`. Use the scripts in `~/Work/IRTSv2/helpers`; the procedure is in `~/Work/IRTSv2/docs/docker_mysql.md`. Port 3336 is now published on `127.0.0.1` only.
+
 MySQL docker image:
 
 ```
