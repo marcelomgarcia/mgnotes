@@ -177,10 +177,10 @@ rowID   added   sourceData
 Another option
 
 ```
-garcm0b@KW20207:~/Work/docker_irts_db$ mysql -h localhost --protocol=tcp --port=3336 -u root -p prod_irts \
+garcm0b@KW20207:~$ mysql -h localhost --protocol=tcp --port=3336 -u root -p prod_irts \
 > -e "select rowID, sourceData from sourceData where rowID=3717029" > ~/Documents/sourceData_rowID.txt
 Enter password:
-garcm0b@KW20207:~/Work/docker_irts_db
+garcm0b@KW20207:~$
 ```
 
 
